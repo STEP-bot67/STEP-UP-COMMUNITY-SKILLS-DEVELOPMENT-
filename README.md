@@ -1,11 +1,33 @@
-<div align="center">
+# Vocational Training Centres Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This project is ready to be deployed to [Netlify](https://netlify.app) through GitHub.
 
-  <h1>Built with AI Studio</h2>
+## Deployment Steps
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1.  **Push to GitHub**:
+    -   Create a new repository on GitHub.
+    -   Initialize your local project as a Git repository (if not already).
+    -   Add your GitHub repository as a remote.
+    -   Push your code to GitHub.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+2.  **Connect to Netlify**:
+    -   Log in to your [Netlify dashboard](https://app.netlify.com).
+    -   Click **"Add new site"** and select **"Import from an existing project"**.
+    -   Choose **GitHub** and authorize Netlify to access your repository.
+    -   Select this repository.
 
-</div>
+3.  **Configure Build Settings**:
+    -   Netlify should automatically detect the settings from `netlify.toml`:
+        -   **Build command**: `npm run build`
+        -   **Publish directory**: `dist`
+    -   Click **"Deploy site"**.
+
+4.  **Add Environment Variables**:
+    -   Go to **Site settings > Environment variables**.
+    -   Add `GEMINI_API_KEY` with your Gemini API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
+
+## Project Structure
+
+-   `src/App.tsx`: Main application code.
+-   `netlify.toml`: Netlify deployment configuration.
+-   `package.json`: Project dependencies and scripts.
